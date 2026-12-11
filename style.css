@@ -144,7 +144,7 @@ a {
     display: flex;
     align-items: center;
     background:
-        url("assets/ecole.jpg")
+        url("ecole.jpg")
         center/cover no-repeat;
 }
 
